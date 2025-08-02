@@ -1,19 +1,19 @@
 import React from "react";
 import "./About.css";
 import rekhaa from'./../Assests/rekhaa.jpg';
+
 import { FaDownload } from "react-icons/fa";
 
 export default function About() {
   return (
     <section className="about-section" id="about">
       <div className="about-container">
-        {/* Profile Image */}
+       
         <div className="about-image-wrapper">
                           <img src={rekhaa} alt="" className="about-img"/>
                      
         </div>
 
-        {/* About Content */}
         <div className="about-content">
 <h2>About Me</h2>
 <p classname="text-white">
@@ -26,7 +26,7 @@ export default function About() {
 <p>
   I enjoy solving real-world problems through clean, efficient code and continuously learning new technologies. I'm currently looking for opportunities to grow and contribute as a full-stack developer.
 </p>
-           <a href="/Rekha_Reddy_Resume.pdf" download className="download-button">
+           <a href="/BodalaRekha_Resume.pdf.pdf" download className="download-button">
             <FaDownload /> Download Resume
           </a>
         </div>

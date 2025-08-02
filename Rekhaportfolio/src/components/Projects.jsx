@@ -6,14 +6,14 @@ const projects = [
     title: "To-Do List App",
     description: "A simple task manager app using React and localStorage.",
     technologies: ["React.js","HTML", "CSS","Local Storage"],
-    github: "https://github.com/your-username/todo-app",
+    github: "https://github.com/rekha-bodala3/todo-app",
     image: "https://via.placeholder.com/300x200"
   },
   {
     title: "Portfolio Website",
     description: "My personal portfolio built with React.",
     technologies: ["React.js", "HTML","CSS","JavaScript"],
-    github: "https://github.com/your-username/portfolio",
+    github: "https://github.com/rekha-bodala3/portfolio",
     image: "https://via.placeholder.com/300x200"
   }
 ];
