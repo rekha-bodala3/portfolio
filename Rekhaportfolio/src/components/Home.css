@@ -1,0 +1,137 @@
+.home-container {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+}
+
+
+
+.name {
+  color: #007bff;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.tagline {
+  font-size: 18px;
+  color: #444;
+  max-width: 600px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  background-color: #00ffff;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+.home-container {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;/* change text color if needed */
+  padding: 40px;
+}
+
+.home-img {
+  width: 400px;         /* Adjust as needed */
+  height: 200px;
+  border-radius: 50%;   /* Makes it round */
+  object-fit: cover;    /* Ensures it fills the circle */
+  border: 5px solid #00ffff;/* Optional: green border */
+   box-shadow: 0 0 25px rgba(0, 255, 255, 0.4); /* Optional: shadow */
+  transition:0.3s ease;
+}
+
+.home-img:hover {
+  transform: scale(1.15); /* Optional: zoom on hover */
+}
+.home-section
+{
+  margin:0;
+  padding-top:0;
+}
+#home
+{
+  margin-top:0;
+  padding-top: 0;
+}
+.home-buttons {
+  margin-top: 20px;
+}
+
+.home-buttons .btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: 0.3s ease;
+    background-color: #00ffff;
+}
+
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #00ffff;
+  color: #000;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+.viewmyprojects-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #00ffff;
+  color: #000;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* <-- This is the gap between buttons */
+  margin-top: 30px;
+}
+
+.contact-button,
+.viewmyprojects-button {
+  padding: 12px 24px;
+  border: none;
+  background-color: #00ffff;
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.contact-button:hover,
+.viewmyprojects-button:hover {
+  background-color: #00cccc;
+}

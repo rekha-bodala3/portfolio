@@ -1,0 +1,15 @@
+.bg-info,.btn-info
+{
+    background:linear-gradient(45deg,rgb(12, 87, 129),rgb(6, 51, 81));
+}
+img{
+    width:100% !important;
+    height:230px !important;
+}
+.input{
+    color:black;
+}
+
+
+
+
